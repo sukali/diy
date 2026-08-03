@@ -112,7 +112,7 @@ CHU综合Pdtv,http://rihou.cc:555/tv/[Pd]CHU综合
 CH5综合Pdtv,http://rihou.cc:555/tv/[Pd]CH5综合
 CH8综合Pdtv,http://rihou.cc:555/tv/[Pd]CH8综合
 astroaodPdtv,http://rihou.cc:555/tv/[Pd]astroaod
-KJ,#genrg#
+开奖频道,#genre#
 香港1线(搅珠),https://vdm6-ali.wujiekeji1.com/live/h6-2.flv
 香港2线(搅珠),https://vdm6-hw.nbgdsygs.com/live/h6-2.flv
 ⑥香港21:30八五,rtmp://ccc.jihbcr.com/live/kkk
