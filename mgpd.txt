@@ -124,3 +124,5 @@ astroaodPdtv,http://rihou.cc:555/tv/[Pd]astroaod
 @老熬21:32采家,https://vdm6-hw.qunleniuniu.com/live/2032-2.flv
 @老熬21:32一三,https://vdm6-ali.hrypl168.com/live/a6.flv
 @老熬21:32播放,https://vdm6-ali.kavimmensucat.com/live/2032-2.flv﻿
+汕头综合频道,http://183.236.43.98:4013/udp/239.253.43.45:5146
+汕头经济生活,http://183.236.43.98:4013/udp/239.253.43.46:5146
